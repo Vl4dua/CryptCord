@@ -1,5 +1,5 @@
 {
-  "version": "0.3.0",
-  "releasedAt": "2026-12-05T00:45:43.288Z",
-  "notes": "Auto-Reinject Watchdog, Outdated Version Popup, E2EE Encrypted Photos & Files, 1-Click Translator, Profile HD Intel & 1-File Settings Backup."
+    "version":  "0.3.1",
+    "releasedAt":  "2026-12-05T00:50:24.611Z",
+    "notes":  "Test Live da GitHub: rilevamento automatico versione vecchia (v0.3.0 -\u003e v0.3.1) attivo!"
 }
