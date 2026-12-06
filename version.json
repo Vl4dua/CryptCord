@@ -1,5 +1,5 @@
 {
-  "version": "0.4.0",
-  "releasedAt": "2026-12-05T01:26:09.725Z",
-  "notes": "Monolith Monochrome Redesign (Black/White/Grey), Macro->Mini Control Hub, Redesigned Top Pill, B&W Logo & Launcher, and 1-Click Auto-Update + Discord Relaunch."
+  "version": "0.4.5",
+  "releasedAt": "2026-12-06T10:40:56.292Z",
+  "notes": "Universal Discord Popup & Stuck Modal Closer: guaranteed X button on every Discord popup, Esc/backdrop force-close, orphan backdrop auto-healer & Ctrl+Shift+W instant dismiss."
 }
